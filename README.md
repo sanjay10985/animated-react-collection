@@ -69,6 +69,13 @@ Like this idea? ⭐ Star this repo & help make it happen!
   - Built with React, Tailwind, GSAP, and Framer Motion
   - 50+ free effects, 150+ total and counting
 
+- [ReactHive UI](https://reacthive.dev/) ![GitHub stars](https://img.shields.io/github/stars/reacthivedev/reacthive-ui?style=social)  
+  Free, open source (MIT) animated components for React and Next.js:
+  - Animated backgrounds, scroll animations, sliders, galleries, page transitions and menus
+  - Install with the shadcn CLI, or copy the file
+  - Built with React, TypeScript, and Tailwind CSS
+  - Live demo for every component
+
 ### Featured Libraries
 
 - [HyperUI](https://www.hyperui.dev/) ![GitHub stars](https://img.shields.io/github/stars/markmead/hyperui?style=social)  
